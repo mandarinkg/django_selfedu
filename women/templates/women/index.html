@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <h3><a href="{% url 'about' %}">about</a></h3>
+    <h3><a href="#">archive/</a></h3>
+
+
+    <div>
+        <p>{{ float }}</p>
+        <p>{{ str }}</p>
+        <p>{{ set }}</p>
+        <p>{{ dict.key_1 }}</p>
+        <p>{{ obj.a }}</p>
+    </div>
+</body>
+</html>
